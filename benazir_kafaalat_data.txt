@@ -1,0 +1,58 @@
+# Benazir Kafaalat Programme - Official Data for RAG Chatbot
+## Program Overview
+ The Unconditional Cash Transfers (UCT) programme also known as “Benazir Kafaalat Programme” is the core programme of BISP. It was initiated in the year 2008. Since inception, the UCT/ Kafaalat initiative has grown to the extent that it is now the largest single cash transfer programme in Pakistan's history. 
+BISP is currently providing cash assistance to around 9 million families under Benazir Kafaalat programme. Starting from Rs. 3,000/-per beneficiary per quarter, the present Benazir Kafaalat stipend is Rs. 8,500/- per beneficiary per quarter.
+## Eligibility Criteria:
+### Standard Eligibility (Based on PMT Score)
+Beneficiaries of “Benazir Kafaalat Programme” are identified/selected through scientific mode of Proxy Means Test (PMT) through National Socio Economic Registry (NSER) survey. The welfare status of a household is determined on a scale between 0-100 of the PMT. The PMT cut-off score for eligibility is decided by BISP Board on the basis of available fiscal space. All families falling within the approved PMT cut-off score are being provided cash assistance under Benazir Kafaalat Programme. The current PMT cut-off score of 32 was approved by the BISP Board in its 52ndmeeting held on 23rd September, 2021. 
+### Special Cases
+For families with a differently abled person, the PMT cut-off score is set at 37 for eligibility.
+Transgenders are required to obtain CNICs from NADRA clearly mentioning gender as transgender. Survey is mandatory at Benazir Registration Centers established in every BISP Tehsil Office. However, PMT cut-off restrictions are relaxed i.e. all transgenders whose survey is conducted successfully, are eligible to apply for inclusion in the programme. 
+### NEXT OF KIN POLICY
+In case of death of a beneficiary, her family is required to submit necessary documents (CNIC of the deceased, CNIC cancellation certificate from NADRA, death certificate from union council and CNIC of family members) in nearest BISP Tehsil Office. After processing, the next-of-kin family members as defined under BISP policy starts receiving payments.
+### Disqualification Criteria
+Government employee or pensioner in the family
+- Ownership of large land or commercial property
+- Receiving assistance from any other government program
+## Financial Benefits
+- Starting from Rs. 3,000 per beneficiary per quarter (2008)
+- Rs. 8,500 per beneficiary per quarter (2023)
+- the current standard payment of Rs. 13,500 (in many cycles of 2026)
+## TO CHECK ELIGIBILITY
+### Using the Official 8171 Web Portal 
+Visit the Official Website: Open your browser and go to the official 8171 web portal: https://8171.bisp.gov.pk/
+Locate the Eligibility Check Section: On the homepage, you will find a clear box or section asking for your 13-digit CNIC number.
+Enter Your CNIC: Carefully type your CNIC number without any dashes or spaces.
+Complete the CAPTCHA: For security purposes, you will be asked to enter the characters shown in the image. This proves you are a human and not a bot.
+Click “Check Eligibility”: Hit the button, and the system will process your request.
+View Your Result: Within seconds, you will see a clear message on your screen. It will either:
+Congratulate you and confirm your eligibility, often providing details about the expected payment or next steps for the BISP 8171 payment 2026.
+Inform you that you are not eligible based on the current data. It may also provide a reason or instructions on how to get re-surveyed if you believe there is an erro
+### Using the 8171 SMS Service (For Basic Phones)
+Open Your SMS Inbox: On your mobile phone, go to the message composer.
+Type Your CNIC: In the message body, simply type your 13-digit CNIC number. Again, no dashes or spaces.
+Send to 8171: Send this SMS to the short code 8171.
+Wait for the Reply: You will receive an automated SMS reply within a few minutes. This message will clearly state your eligibility status for the Ehsaas program 8171 or BISP.
+## Application Process
+- Complete NSER survey at nearest BISP Tehsil Office
+- Provide information about income, household members, residence
+- Get biometric verification done at NADRA desk
+- Receive confirmation SMS from 8171 after registration
+## Registration Method
+- Visit nearest BISP Tehsil Office
+- Complete NSER survey (if not done already)
+- Provide income, household members, and residence information
+- Biometric verification at NADRA verification desk
+- Receive confirmation SMS from 8171
+##Required Documents for Registration:
+Original CNIC of the female head of the household.
+CNICs of all adult family members.
+Children’s B-Forms.
+Utility bills (if any).
+Mobile phone number (for updates).
+## Payment Collection Methods
+- HBL and Bank Alfalah ATMs (after biometric verification)
+- BISP-designated campsites
+- JazzCash/Easypaisa approved agents
+## BISP Helpline
+To lodge complaints, beneficiaries can visit nearest Tehsil office of BISP or call at BISP HQs, Islamabad toll free help line (0800-26477).
